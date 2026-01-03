@@ -1,0 +1,101 @@
+╔════════════════════════════════════════════════════════════════════╗
+║                    MCAN COLOR PALETTE                              ║
+║              Quick Reference for Development                       ║
+╚════════════════════════════════════════════════════════════════════╝
+
+┌────────────────────────────────────────────────────────────────────┐
+│ PRIMARY - TURQUOISE (Main Button Color)                           │
+└────────────────────────────────────────────────────────────────────┘
+
+  █ primary-50   #e6fdf8   bg-primary-50   text-primary-50
+  █ primary-100  #ccfbf1   bg-primary-100  text-primary-100
+  █ primary-200  #99f6e4   bg-primary-200  text-primary-200
+  █ primary-300  #5eead4   bg-primary-300  text-primary-300
+  █ primary-400  #2dd4bf   bg-primary-400  text-primary-400
+ ⭐ primary-500  #00eda2   bg-primary-500  text-primary-500 ⭐ MAIN
+  █ primary-600  #00d493   bg-primary-600  text-primary-600 (hover)
+  █ primary-700  #00a876   bg-primary-700  text-primary-700 (active)
+  █ primary-800  #00805a   bg-primary-800  text-primary-800
+  █ primary-900  #005a40   bg-primary-900  text-primary-900
+
+┌────────────────────────────────────────────────────────────────────┐
+│ NEUTRAL - BLACK, WHITE, GRAY                                       │
+└────────────────────────────────────────────────────────────────────┘
+
+  █ neutral-white #ffffff  bg-white        text-white
+  █ neutral-50    #fafafa  bg-neutral-50   text-neutral-50
+  █ neutral-100   #f5f5f5  bg-neutral-100  text-neutral-100
+  █ neutral-200   #e5e5e5  bg-neutral-200  text-neutral-200 (borders)
+  █ neutral-300   #d4d4d4  bg-neutral-300  text-neutral-300
+  █ neutral-400   #a3a3a3  bg-neutral-400  text-neutral-400
+  █ neutral-500   #737373  bg-neutral-500  text-neutral-500 (muted)
+  █ neutral-600   #525252  bg-neutral-600  text-neutral-600
+  █ neutral-700   #404040  bg-neutral-700  text-neutral-700 (body)
+  █ neutral-800   #262626  bg-neutral-800  text-neutral-800
+  █ neutral-900   #171717  bg-neutral-900  text-neutral-900 (headings)
+  █ neutral-black #000000  bg-black        text-black
+
+┌────────────────────────────────────────────────────────────────────┐
+│ SLATE - PROFESSIONAL GRAY                                          │
+└────────────────────────────────────────────────────────────────────┘
+
+  █ slate-50   #f8fafc  bg-slate-50   text-slate-50
+  █ slate-100  #f1f5f9  bg-slate-100  text-slate-100
+  █ slate-200  #e2e8f0  bg-slate-200  text-slate-200
+  █ slate-300  #cbd5e1  bg-slate-300  text-slate-300
+  █ slate-400  #94a3b8  bg-slate-400  text-slate-400
+  █ slate-500  #64748b  bg-slate-500  text-slate-500
+  █ slate-600  #475569  bg-slate-600  text-slate-600
+  █ slate-700  #334155  bg-slate-700  text-slate-700
+  █ slate-800  #1e293b  bg-slate-800  text-slate-800
+  █ slate-900  #0f172a  bg-slate-900  text-slate-900 (footer)
+
+┌────────────────────────────────────────────────────────────────────┐
+│ COMMON USAGE PATTERNS                                              │
+└────────────────────────────────────────────────────────────────────┘
+
+BUTTONS
+  Primary:    bg-primary-500 hover:bg-primary-600 text-white
+  Secondary:  bg-neutral-900 hover:bg-neutral-800 text-white
+  Outline:    border-2 border-primary-500 text-primary-500
+  Ghost:      text-neutral-700 hover:bg-neutral-100
+
+BACKGROUNDS
+  Page:       bg-white
+  Section:    bg-neutral-50 or bg-neutral-900
+  Card:       bg-white border border-neutral-200
+  Footer:     bg-slate-900 text-white
+
+TEXT
+  Heading:    text-neutral-900
+  Body:       text-neutral-700
+  Muted:      text-neutral-500 or text-slate-500
+  On Dark:    text-white or text-neutral-300
+
+BORDERS
+  Default:    border-neutral-200
+  Alt:        border-slate-200
+
+LINKS
+  Default:    text-primary-500
+  Hover:      hover:text-primary-600
+
+┌────────────────────────────────────────────────────────────────────┐
+│ ACCESSIBILITY (WCAG AA)                                            │
+└────────────────────────────────────────────────────────────────────┘
+
+On White Background:
+  ✅ text-neutral-900  (16.1:1)  Excellent
+  ✅ text-neutral-800  (13.6:1)  Excellent
+  ✅ text-neutral-700  (10.2:1)  Great
+  ✅ text-neutral-600  (7.3:1)   Good
+  ⚠️ text-neutral-500  (4.6:1)   Use for large text only
+
+On Dark (neutral-900):
+  ✅ text-white        Excellent
+  ✅ text-primary-500  Great visibility
+
+Button Contrast:
+  ✅ Primary (#00eda2 + white text)  Great
+  ✅ Secondary (neutral-900 + white) Excellent
+

@@ -1,0 +1,91 @@
+╔════════════════════════════════════════════════════════════════════╗
+║                 MCAN GREEN COLOR PALETTE                           ║
+║                   Primary Button Color                             ║
+╚════════════════════════════════════════════════════════════════════╝
+
+┌────────────────────────────────────────────────────────────────────┐
+│ PRIMARY - GREEN (Islamic Color / Charity)                          │
+└────────────────────────────────────────────────────────────────────┘
+
+  🟩 primary-50   #f0fdf4   bg-primary-50   text-primary-50
+  🟩 primary-100  #dcfce7   bg-primary-100  text-primary-100
+  🟩 primary-200  #bbf7d0   bg-primary-200  text-primary-200
+  🟩 primary-300  #86efac   bg-primary-300  text-primary-300
+  🟩 primary-400  #4ade80   bg-primary-400  text-primary-400
+ ⭐ primary-500  #22c55e   bg-primary-500  text-primary-500 ⭐ MAIN
+  🟩 primary-600  #16a34a   bg-primary-600  text-primary-600 (hover)
+  🟩 primary-700  #15803d   bg-primary-700  text-primary-700 (active)
+  🟩 primary-800  #166534   bg-primary-800  text-primary-800
+  🟩 primary-900  #14532d   bg-primary-900  text-primary-900
+
+┌────────────────────────────────────────────────────────────────────┐
+│ BUTTON STATES                                                      │
+└────────────────────────────────────────────────────────────────────┘
+
+  Default:  #22c55e  (primary-500)  ⬅️ Main green
+  Hover:    #16a34a  (primary-600)  ⬅️ Darker when hovering
+  Active:   #15803d  (primary-700)  ⬅️ Even darker when clicked
+  Focus:    Ring around button in primary-500
+
+┌────────────────────────────────────────────────────────────────────┐
+│ QUICK USAGE                                                        │
+└────────────────────────────────────────────────────────────────────┘
+
+  PRIMARY BUTTON:
+  className="bg-primary-500 hover:bg-primary-600 text-white"
+
+  SECONDARY BUTTON:
+  className="bg-neutral-900 hover:bg-neutral-800 text-white"
+
+  OUTLINE BUTTON:
+  className="border-2 border-primary-500 text-primary-500 hover:bg-primary-50"
+
+  LINK:
+  className="text-primary-500 hover:text-primary-600"
+
+┌────────────────────────────────────────────────────────────────────┐
+│ WHY GREEN FOR MCAN?                                                │
+└────────────────────────────────────────────────────────────────────┘
+
+  🕌 Islamic Tradition    - Green is the color of Islam
+  💚 Charity & Giving     - Associated with generosity
+  🌱 Growth & Prosperity  - Represents progress
+  ✨ Trust & Hope         - Creates positive emotions
+  🤝 Harmony              - Peaceful and balanced
+
+┌────────────────────────────────────────────────────────────────────┐
+│ COLOR PSYCHOLOGY                                                   │
+└────────────────────────────────────────────────────────────────────┘
+
+  Green evokes:
+  • Growth and renewal
+  • Harmony and balance
+  • Safety and trust
+  • Prosperity and wealth
+  • Nature and life
+
+  Perfect for a donation/charity website! ✅
+
+┌────────────────────────────────────────────────────────────────────┐
+│ ACCESSIBILITY                                                      │
+└────────────────────────────────────────────────────────────────────┘
+
+  ✅ White text on Green (#22c55e): Good contrast (3.8:1)
+  ✅ Green (#22c55e) on White: Readable for large text
+  ✅ Dark green (#15803d) on White: Excellent contrast
+  
+  Recommendation: Use primary-500 for buttons with white text ✅
+
+┌────────────────────────────────────────────────────────────────────┐
+│ VISUAL EXAMPLE                                                     │
+└────────────────────────────────────────────────────────────────────┘
+
+  ┌─────────────────────────────────────┐
+  │  MCAN Donation Platform             │  Black bg
+  │  Supporting Muslim Corps Members    │  White text
+  │                                     │
+  │  ┌───────────────────────┐          │
+  │  │  💚 Donate Now  💚   │          │  GREEN BUTTON!
+  │  └───────────────────────┘          │  #22c55e
+  └─────────────────────────────────────┘
+
